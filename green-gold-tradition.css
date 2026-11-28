@@ -255,8 +255,36 @@ main, .hero, .invitation-section, .couple-section, .celebration-section,
   body::before { background-position: center, center, 58% center; animation-duration: 62s; }
   .hero { background: transparent !important; }
   .hero-shade { background: linear-gradient(180deg, rgba(2, 33, 24, .74), rgba(3, 44, 30, .5) 52%, rgba(2, 27, 20, .83)); }
-  .couple-names { max-width: 100%; font-size: clamp(2.45rem, 10.8vw, 4rem); line-height: 1.45; }
-  .couple-names span { max-width: 100%; }
+  .couple-names {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    gap: 0;
+    overflow: visible;
+    font-size: clamp(2rem, 9vw, 3rem);
+    line-height: 1.38;
+    text-align: center;
+  }
+  .couple-names span {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    padding-inline: .05em;
+    overflow-wrap: anywhere;
+    text-align: center;
+  }
+  .couple-names em { margin: .02em 0 .08em; font-size: .36em; line-height: 1.1; }
+  .portrait-pair { grid-template-columns: minmax(0, 1fr); max-width: 520px; gap: 1rem; }
+  .pair-symbol { grid-column: 1; grid-row: auto; justify-self: center; margin: 0; }
+  .person-card-text-only .person-copy { min-width: 0; padding: 2rem 1rem; }
+  .person-card-text-only .person-copy h3 { max-width: 100%; font-size: clamp(1.65rem, 7vw, 2.2rem); line-height: 1.5; overflow-wrap: anywhere; }
+  .person-card-text-only .person-copy p { overflow-wrap: anywhere; }
+  .closing-card h2 { display: grid; grid-template-columns: minmax(0, 1fr); gap: .15rem; font-size: clamp(1.65rem, 7vw, 2.5rem); line-height: 1.45; }
+  .closing-card h2 span { max-width: 100%; overflow-wrap: anywhere; text-align: center; }
+  .closing-card h2 i { line-height: 1; }
   .invitation-title { font-size: clamp(1.32rem, 6vw, 1.7rem); }
   .countdown-wrap, .event-row, .venue-card { backdrop-filter: blur(7px); }
 }
