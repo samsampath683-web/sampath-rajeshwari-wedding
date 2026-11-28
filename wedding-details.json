@@ -1,8 +1,8 @@
 {
   "languageOptions": ["ta", "en"],
   "couple": {
-    "groom": { "en": "J. Sampath", "ta": "ஜெ. சம்பத்" },
-    "bride": { "en": "D. Rajeshwari", "ta": "டி. ராஜேஸ்வரி" }
+    "groom": { "en": "J. Sampath", "ta": "J. சம்பத்" },
+    "bride": { "en": "D. Rajeshwari", "ta": "D. ராஜேஸ்வரி" }
   },
   "invocation": { "en": "Thiruporur Murugan Thunai", "ta": "திருப்போரூர் முருகன் துணை" },
   "wedding": {

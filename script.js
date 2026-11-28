@@ -15,7 +15,7 @@
     });
     document.title = key === "en"
       ? "J. Sampath & D. Rajeshwari | Wedding Invitation"
-      : "ஜெ. சம்பத் & டி. ராஜேஸ்வரி · திருமண அழைப்பிதழ்";
+      : "J. சம்பத் & D. ராஜேஸ்வரி · திருமண அழைப்பிதழ்";
     try { localStorage.setItem("wedding-language", key); } catch {}
   }
 
