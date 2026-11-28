@@ -1,0 +1,159 @@
+/* Murugan inspired jewel tones, sculpted temple details and softer motion. */
+:root {
+  --wine: #761d36;
+  --deep: #230818;
+  --rose: #a53d4b;
+  --gold: #edc45e;
+  --gold2: #fff0b9;
+  --paper: #fffaf0;
+  --ink: #321826;
+  --muted: #71565d;
+  --serif: "Cinzel", "Cormorant Garamond", Georgia, serif;
+  --tamil: "Noto Serif Tamil", "Nirmala UI", "Latha", serif;
+  --peacock: #126b67;
+}
+
+body {
+  background-image: linear-gradient(180deg, rgba(30, 6, 19, .3), rgba(30, 6, 19, .57)), url("images/bg.jpg");
+  background-color: #230818;
+}
+
+.site-header {
+  border-color: rgba(237, 196, 94, .55);
+  background: linear-gradient(100deg, rgba(34, 7, 22, .97), rgba(61, 14, 31, .94), rgba(20, 55, 53, .93));
+  box-shadow: 0 10px 35px rgba(18, 4, 14, .25);
+}
+
+.brand-seal {
+  border-color: var(--gold);
+  background: radial-gradient(circle at 35% 25%, #fff1bd, #d49c42 48%, #751d37 52%, #321024 100%);
+  box-shadow: 0 0 0 4px rgba(237, 196, 94, .13), 0 0 25px rgba(237, 196, 94, .26);
+}
+
+.main-nav a { min-height: 44px; display: inline-flex; align-items: center; }
+.main-nav a:hover { color: #fff0b9; text-shadow: 0 0 16px rgba(237, 196, 94, .45); }
+.language-switch { padding: 4px; border-color: rgba(255, 240, 185, .45); background: rgba(255,255,255,.08); }
+.language-button { min-width: 48px; min-height: 40px; }
+
+.hero {
+  min-height: min(940px, calc(100svh - 72px));
+  background: linear-gradient(90deg, rgba(35,8,24,.13), rgba(35,8,24,.02)), url("images/bg.jpg") center 48% / cover no-repeat;
+}
+
+.hero-shade {
+  background: linear-gradient(90deg, rgba(28,5,19,.82) 0%, rgba(39,7,26,.68) 34%, rgba(30,9,24,.22) 72%, rgba(26,7,22,.2) 100%),
+    linear-gradient(0deg, rgba(27,6,20,.62), transparent 34%),
+    radial-gradient(ellipse at 67% 46%, rgba(255,224,143,.28), transparent 42%);
+}
+
+.hero-inner { width: min(1280px, calc(100% - 4rem)); gap: clamp(2.3rem, 5vw, 5.5rem); }
+.blessing { color: #fff1bf; text-shadow: 0 2px 18px rgba(255, 200, 94, .3); }
+.overline { color: #ffdfa0; }
+.couple-names { letter-spacing: -.015em; line-height: 1.14; }
+.couple-names span { color: #fff7e5; text-shadow: 0 1px 0 #fff0bf, 0 2px 0 #e1b75e, 0 4px 0 #ac713b, 0 7px 0 #6c362d, 0 12px 24px rgba(15,2,13,.58); }
+.couple-names span:last-child { color: #fff0b7; text-shadow: 0 1px 0 #fff8dc, 0 2px 0 #e4bd68, 0 4px 0 #b78143, 0 7px 0 #713d30, 0 12px 24px rgba(15,2,13,.58); }
+.couple-names em { color: #58c6b0; text-shadow: 0 3px 17px rgba(60,224,194,.42); }
+.hero-subtitle { color: rgba(255,250,237,.94); }
+
+.portrait-frame {
+  width: min(100%, 430px);
+  height: clamp(430px, 48vw, 570px);
+  border: 7px solid rgba(255, 233, 173, .95);
+  border-radius: 220px 220px 24px 24px;
+  background: linear-gradient(145deg, #fff0b9, #a96d31 52%, #541526);
+  box-shadow: 0 28px 70px rgba(12,2,10,.55), 0 0 0 12px rgba(237,196,94,.17), 0 0 0 23px rgba(255,240,185,.08), 0 0 75px rgba(255,191,79,.3);
+  animation: portrait-glow 7s ease-in-out infinite;
+}
+
+.portrait-frame::before { inset: 12px; border: 2px solid rgba(255,244,204,.88); border-radius: 210px 210px 16px 16px; }
+.portrait-frame img { object-position: center 40%; animation: portrait-breathe 12s ease-in-out infinite alternate; }
+.frame-corner { color: #fff0b9; text-shadow: 0 2px 12px #8d4a20; }
+.photo-ribbon { border: 1px solid rgba(255,239,189,.75); background: linear-gradient(110deg, #f8df9f, #d69e42 48%, #fff0bc); color: #4e1830; }
+
+/* Sculpted gold pillars frame the couple image on wide screens. */
+.hero-visual::before, .hero-visual::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  top: 8%;
+  width: clamp(27px, 4vw, 48px);
+  height: 82%;
+  border: 1px solid rgba(255,239,183,.78);
+  border-radius: 12px 12px 8px 8px;
+  background: linear-gradient(90deg, #60301c 0%, #c88a39 16%, #ffe6a0 34%, #bd8138 52%, #6c361e 75%, #e3b55c 100%);
+  box-shadow: inset 4px 0 8px rgba(255,249,211,.42), inset -6px 0 9px rgba(54,13,20,.48), 0 16px 28px rgba(11,2,10,.38);
+  transform: perspective(500px) rotateY(-8deg);
+  opacity: .91;
+}
+.hero-visual::before { left: 2%; }
+.hero-visual::after { right: 2%; transform: perspective(500px) rotateY(8deg); }
+.portrait-frame { z-index: 1; }
+.hero-visual { isolation: isolate; }
+.hero-visual::before, .hero-visual::after { pointer-events: none; }
+
+.floating-seal {
+  border-color: #fff0b9;
+  background: radial-gradient(circle at 30% 25%, #fff5d7, #e0b350 47%, #8d2942 49%, #351026 100%);
+  color: #fff5d7;
+  box-shadow: 0 0 0 7px rgba(237,196,94,.16), 0 15px 35px rgba(0,0,0,.38), 0 0 25px rgba(255,208,97,.4);
+}
+
+.gold-button, .text-button, .map-button {
+  min-height: 52px;
+  padding: .82rem 1.35rem;
+  border-radius: 999px;
+  letter-spacing: .025em;
+  font-weight: 600;
+}
+.gold-button {
+  border: 1px solid #fff0bc;
+  background: linear-gradient(120deg, #fff4c9 0%, #eec65e 36%, #d89236 72%, #f5d478 100%);
+  color: #42152b;
+  box-shadow: 0 5px 0 #79401f, 0 14px 28px rgba(20,3,14,.35), inset 0 1px 0 #fffbe4;
+}
+.gold-button:hover { transform: translateY(-3px); box-shadow: 0 8px 0 #79401f, 0 21px 36px rgba(20,3,14,.43), 0 0 24px rgba(255,221,117,.25); }
+.text-button { border: 1px solid rgba(255,240,185,.72); background: rgba(20,64,62,.55); color: #f5fff0; }
+.text-button:hover { background: rgba(21,103,94,.8); transform: translateY(-2px); }
+.hero-actions { gap: 1rem; }
+
+.section-light { background: radial-gradient(ellipse at 50% 0%, #fff8df, transparent 60%), linear-gradient(135deg, #fffdf5, #f7e8d4 45%, #fffaf0); }
+.invitation-copy h2, .section-heading h2, .closing-card h2 { color: #651c36; }
+.section-kicker { color: #8b5c21; }
+.section-kicker i { color: #128476; }
+.section-dark { background: radial-gradient(ellipse at 50% 0%, rgba(24,119,105,.23), transparent 47%), linear-gradient(135deg, #21091b, #4e1532 52%, #173c3c); }
+.person-card { border-color: rgba(237,196,94,.76); background: linear-gradient(160deg, #fffdf6, #f4e5cb); }
+.person-image { border-color: #f1cb69; }
+.person-copy small { color: #16756f; }
+.person-copy h3 { color: #681d39; }
+.event-row { border-color: rgba(137,53,69,.23); background: linear-gradient(110deg, rgba(255,255,255,.93), rgba(255,244,221,.86)); }
+.event-row-featured .event-date-block { background: linear-gradient(145deg, #137d73, #0f4e51); }
+.venue-section { background: #220819; }
+.venue-card { border-color: #f0c65e; background: linear-gradient(145deg, rgba(91,22,49,.95), rgba(24,61,59,.95)); }
+.venue-card .gold-button { color: #45172e; }
+.map-button { min-width: 210px; }
+.closing-card { position: relative; }
+.closing-card::before { content: "✦"; position: absolute; inset: 7% auto auto 50%; color: rgba(21,120,106,.14); font-size: clamp(5rem, 20vw, 13rem); transform: translateX(-50%); pointer-events: none; animation: sacred-orbit 24s linear infinite; }
+.closing-card > * { position: relative; }
+
+.reveal { transform: perspective(1100px) translate3d(0,42px,-16px) rotateX(5deg) scale(.985); transition-duration: .95s; }
+.reveal.is-visible { transform: perspective(1100px) translate3d(0,0,0) rotateX(0) scale(1); }
+.petal { color: rgba(255,237,181,.9); text-shadow: 0 0 12px rgba(255,194,76,.76); }
+
+@keyframes portrait-glow { 0%,100% { box-shadow: 0 28px 70px rgba(12,2,10,.55),0 0 0 12px rgba(237,196,94,.17),0 0 0 23px rgba(255,240,185,.08),0 0 65px rgba(255,191,79,.23); } 50% { box-shadow: 0 34px 78px rgba(12,2,10,.58),0 0 0 14px rgba(237,196,94,.23),0 0 0 26px rgba(255,240,185,.1),0 0 92px rgba(255,191,79,.36); } }
+@keyframes portrait-breathe { from { transform: scale(1.02); } to { transform: scale(1.09); } }
+@keyframes sacred-orbit { from { transform: translateX(-50%) rotate(0); } to { transform: translateX(-50%) rotate(360deg); } }
+
+@media (max-width: 700px) {
+  .hero { background-position: 52% center; }
+  .hero-shade { background: linear-gradient(180deg, rgba(27,5,19,.82), rgba(42,9,28,.52) 48%, rgba(26,7,21,.83)); }
+  .hero-inner { width: min(100% - 2rem, 570px); }
+  .hero-visual::before, .hero-visual::after { top: 7%; height: 82%; width: 22px; }
+  .hero-visual::before { left: 1%; }
+  .hero-visual::after { right: 1%; }
+  .portrait-frame { width: min(72vw, 330px); height: min(96vw, 440px); }
+  .gold-button, .text-button { min-height: 50px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .portrait-frame, .portrait-frame img, .closing-card::before { animation: none !important; }
+}
