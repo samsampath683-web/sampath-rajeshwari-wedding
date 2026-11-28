@@ -1,0 +1,39 @@
+{
+  "languageOptions": ["ta", "en"],
+  "couple": {
+    "groom": { "en": "J. Sampath", "ta": "ஜெ. சம்பத்" },
+    "bride": { "en": "D. Rajeshwari", "ta": "டி. ராஜேஸ்வரி" }
+  },
+  "invocation": { "en": "Thiruporur Murugan Thunai", "ta": "திருப்போரூர் முருகன் துணை" },
+  "wedding": {
+    "date": "2027-01-28",
+    "weekday": { "en": "Thursday", "ta": "வியாழக்கிழமை" },
+    "time": { "en": "7:30 AM–9:00 AM", "ta": "காலை 7:30–9:00 மணி" },
+    "venue": { "en": "Sri Napa Kalyana Mandapam A/C", "ta": "ஸ்ரீ நபா கல்யாண மண்டபம் A/C" },
+    "address": "New 29/9, Mint Suburayalu Street, Old Washermenpet, Chennai-21",
+    "landmark": "Opp. Theagarayar College Metro & Singapore Complex"
+  },
+  "events": [
+    {
+      "name": { "en": "Pandhakkal", "ta": "பந்தக்கால்" },
+      "date": "2027-01-24",
+      "weekday": { "en": "Sunday", "ta": "ஞாயிற்றுக்கிழமை" },
+      "time": { "en": "4:30 AM–6:00 AM", "ta": "காலை 4:30–6:00 மணி" }
+    },
+    {
+      "name": { "en": "Reception", "ta": "வரவேற்பு" },
+      "date": "2027-01-27",
+      "weekday": { "en": "Wednesday", "ta": "புதன்கிழமை" },
+      "time": { "en": "6:30 PM onwards", "ta": "மாலை 6:30 மணி முதல்" }
+    },
+    {
+      "name": { "en": "Music", "ta": "இசை" },
+      "description": { "en": "DJ (as printed on the invitation)", "ta": "DJ (அழைப்பிதழில் உள்ளபடி)" }
+    }
+  ],
+  "websiteMusicPreference": "No background music; user requested none.",
+  "notes": [
+    "Venue and street spellings are preserved from the English invitation; please confirm if they should be corrected before publishing.",
+    "The invitation lists DJ for the reception program. The website has no background soundtrack, as requested."
+  ]
+}

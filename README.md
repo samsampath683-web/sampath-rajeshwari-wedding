@@ -1,0 +1,26 @@
+# Sampath & Rajeshwari — Wedding Invitation
+
+தமிழ் / English மொழி மாற்று, அழைப்பிதழ் தகவல்கள், நிகழ்ச்சி அட்டவணை, இட வரைபடம், மணமக்கள் படங்கள் மற்றும் scroll motion கொண்ட local website.
+
+## திறந்து பார்க்க
+
+இந்த folder-ஐ VS Code-ல் திறந்து, `index.html`-ஐ Chrome-ல் திறக்கவும். பாடல் அல்லது server தேவையில்லை. Tamil display font-ஐ சிறப்பாகக் காட்ட இணையம் இருந்தால் Google Fonts-இலிருந்து Noto Serif Tamil load ஆகும்; offline-ல் கணினியின் Tamil font fallback ஆகும்.
+
+## பயன்படுத்தப்படும் படங்கள்
+
+- `images/bg.jpg` — அழைப்பிதழுக்கான மண்டப background
+- `assets/optimized/couple-photo.jpg` — மணமக்கள் photo
+- `assets/optimized/couple-illustration.jpg` — பாரம்பரிய couple illustration
+- `assets/optimized/bride-portrait.jpg`, `assets/optimized/groom-portrait.jpg` — portrait illustrations
+
+Website-ல் background audio இல்லை; music files பக்கத்தில் இணைக்கப்படவில்லை.
+
+## இயக்கம்
+
+- தமிழ் / English language switch
+- திருமண countdown
+- scroll-ல் 3D reveal மற்றும் மேலே progress indicator
+- desktop-ல் photo cards மீது pointer நகர்த்தும்போது மென்மையான 3D tilt
+- mobile மற்றும் reduced-motion அமைப்புகளுக்கு ஏற்ற வடிவம்
+
+பெயர், தேதி, நிகழ்ச்சி, முகவரி விவரங்கள் `wedding-details.json`-ல் உள்ள அழைப்பிதழிலிருந்து எடுக்கப்பட்டவை. Google Maps link-ஐத் திறக்க இணையம் தேவை.
