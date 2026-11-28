@@ -1,0 +1,121 @@
+/* Visual direction based on the user's temple courtyard reference. */
+:root {
+  --wine: #671327;
+  --deep: #1c1110;
+  --rose: #a52b36;
+  --gold: #f0bd47;
+  --gold2: #fff0ad;
+  --peacock: #08726d;
+  --paper: #fff8e8;
+  --serif: "Cormorant Garamond", Georgia, serif;
+  --tamil: "Noto Serif Tamil", "Nirmala UI", "Latha", serif;
+}
+
+body {
+  background-color: #26180e;
+  background-image: linear-gradient(rgba(24, 13, 10, .35), rgba(32, 11, 16, .7)), url("images/murugan-temple-reference.jpg");
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.site-header {
+  background: linear-gradient(100deg, rgba(39, 13, 17, .98), rgba(96, 21, 31, .96) 68%, rgba(7, 64, 60, .97));
+  border-color: rgba(249, 209, 107, .78);
+  box-shadow: 0 8px 34px rgba(22, 8, 5, .4);
+}
+.brand-seal {
+  border: 2px solid #ffe3a0;
+  background: radial-gradient(circle at 34% 25%, #fff5d3, #dca63e 43%, #97233a 47%, #471224 100%);
+  box-shadow: 0 0 0 4px rgba(255, 215, 124, .17), 0 0 22px rgba(255, 206, 82, .35);
+}
+.language-button.is-active { background: linear-gradient(135deg, #fff3c2, #e5ae3e 62%, #fff0af); color: #461321; }
+.main-nav a { text-shadow: 0 1px 6px rgba(0,0,0,.3); }
+
+.hero {
+  min-height: min(920px, calc(100svh - 72px));
+  background-image: url("images/murugan-temple-reference.jpg");
+  background-position: center 45%;
+  background-size: cover;
+}
+.hero-shade {
+  background: linear-gradient(90deg, rgba(20, 14, 11, .83) 0%, rgba(35, 14, 12, .66) 32%, rgba(42, 23, 15, .25) 62%, rgba(18, 16, 14, .13) 100%),
+    linear-gradient(0deg, rgba(27, 10, 13, .74), transparent 34%),
+    linear-gradient(180deg, rgba(16, 16, 13, .1), transparent 24%);
+}
+.hero-inner { width: min(1280px, calc(100% - 4rem)); }
+.hero-copy {
+  padding: clamp(1.2rem, 2.5vw, 2rem);
+  border: 1px solid rgba(255, 227, 155, .36);
+  border-radius: 1.4rem;
+  background: linear-gradient(135deg, rgba(42, 13, 17, .57), rgba(33, 25, 18, .36));
+  box-shadow: 0 24px 64px rgba(17, 9, 6, .22), inset 0 1px 0 rgba(255, 242, 195, .13);
+  backdrop-filter: blur(5px);
+}
+.blessing { color: #fff1bd; }
+.overline { color: #ffd878; }
+.couple-names { letter-spacing: 0; line-height: 1.24; }
+.couple-names span {
+  text-transform: none;
+  color: #fff1b3;
+  -webkit-text-stroke: .45px rgba(255, 249, 220, .9);
+  text-shadow: 0 1px 0 #fff4c6, 0 2px 0 #eac163, 0 4px 0 #bd7a2e, 0 7px 0 #783e20, 0 10px 0 #4d211b, 0 17px 28px rgba(9, 3, 2, .72);
+}
+.couple-names span:last-child {
+  color: #fff0bd;
+  text-shadow: 0 1px 0 #fff7d5, 0 2px 0 #eac163, 0 4px 0 #bd7a2e, 0 7px 0 #783e20, 0 10px 0 #4d211b, 0 17px 28px rgba(9, 3, 2, .72);
+}
+.couple-names em { color: #68ddc2; font-size: .4em; text-shadow: 0 3px 16px rgba(60, 255, 220, .5); }
+html[lang="en"] .couple-names { font-family: "Cinzel Decorative", "Cormorant Garamond", serif; font-size: clamp(2.5rem, 4.7vw, 4.7rem); }
+html[lang="en"] .couple-names span { letter-spacing: -.025em; }
+html[lang="ta"] .couple-names { font-family: "Noto Serif Tamil", "Nirmala UI", serif; font-size: clamp(2.7rem, 5.2vw, 4.9rem); font-weight: 700; line-height: 1.42; }
+.hero-subtitle { color: #fffdf3; text-shadow: 0 2px 8px rgba(0,0,0,.6); }
+.hero-date { border-color: rgba(255, 224, 146, .86); background: linear-gradient(130deg, rgba(67, 17, 26, .88), rgba(24, 52, 47, .82)); box-shadow: 0 14px 28px rgba(0,0,0,.24), inset 0 1px 0 rgba(255,255,255,.15); }
+
+/* The carved temple pillars and peacock in the supplied background carry the Murugan motif. */
+.hero-visual::before, .hero-visual::after { content: none !important; }
+.portrait-frame {
+  border: 5px solid #f7d36e;
+  border-radius: 220px 220px 28px 28px;
+  box-shadow: 0 28px 75px rgba(9, 4, 2, .62), 0 0 0 10px rgba(255, 225, 143, .19), 0 0 0 18px rgba(255, 249, 220, .11), 0 0 60px rgba(255, 190, 65, .3);
+}
+.portrait-frame::before { border-color: rgba(255, 242, 198, .94); }
+.photo-ribbon { border: 1px solid rgba(255, 249, 222, .95); background: linear-gradient(120deg, #fff2ba, #e6b84d 54%, #fff4cb); color: #571522; }
+.floating-seal { border-color: #ffebad; background: radial-gradient(circle, #ffeeb6, #d99c31 42%, #08726d 46%, #133c37 100%); }
+
+.gold-button {
+  min-height: 54px;
+  padding: .85rem 1.4rem;
+  border: 1px solid #fff2c2;
+  background: linear-gradient(125deg, #fff6ce 0%, #f0c04d 40%, #d58b25 72%, #ffe28a 100%);
+  color: #40101c;
+  box-shadow: 0 6px 0 #754017, 0 15px 30px rgba(15,5,3,.38), inset 0 1px 0 #fffef0;
+}
+.gold-button:hover { transform: translateY(-4px); box-shadow: 0 10px 0 #754017, 0 23px 40px rgba(15,5,3,.44), 0 0 25px rgba(255,211,90,.34); }
+.text-button { min-height: 54px; border: 1px solid rgba(245, 229, 177, .85); background: linear-gradient(135deg, rgba(10, 103, 94, .82), rgba(10, 46, 44, .9)); color: #fff8df; }
+
+.section-light { background: linear-gradient(135deg, #fff8e8, #f4dfba 46%, #fff7e6); }
+.invitation-copy h2, .section-heading h2, .closing-card h2 { color: #671327; }
+.section-dark { background: linear-gradient(135deg, #220b15, #5b1727 45%, #0c4948); }
+.person-card { border-color: rgba(224, 177, 70, .9); box-shadow: 0 12px 0 rgba(83, 37, 20, .22), 0 30px 55px rgba(14, 6, 3, .34); }
+.person-copy h3 { font-family: "Cinzel Decorative", "Noto Serif Tamil", serif; color: #6e1930; }
+.person-copy small { color: #0c726b; }
+.event-date-block { border-color: #d39a33; }
+.event-row-featured .event-date-block { background: linear-gradient(145deg, #08726d, #113d3b); }
+.venue-backdrop { background-image: linear-gradient(90deg, rgba(31, 10, 14, .82), rgba(9, 50, 47, .55)), url("images/murugan-temple-reference.jpg"); background-position: center 49%; background-size: cover; }
+.venue-card { background: linear-gradient(145deg, rgba(81, 17, 30, .94), rgba(8, 65, 61, .93)); border-color: #f4cc63; }
+.closing-card::before { color: rgba(7, 114, 109, .17); }
+
+@media (max-width: 700px) {
+  .hero { background-position: 43% center; }
+  .hero-shade { background: linear-gradient(180deg, rgba(23, 13, 11, .72), rgba(41, 14, 16, .48) 48%, rgba(23, 9, 13, .86)); }
+  .hero-inner { width: min(100% - 1.3rem, 560px); }
+  .hero-copy { padding: 1.2rem .95rem 1.4rem; border-radius: 1rem; }
+  html[lang="ta"] .couple-names { font-size: clamp(2.3rem, 10vw, 3.7rem); line-height: 1.48; }
+  html[lang="en"] .couple-names { font-size: clamp(2.15rem, 9vw, 3.25rem); }
+  .hero-actions { gap: .8rem; }
+  .gold-button, .text-button { min-height: 52px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero::before, .hero::after { animation: none !important; }
+}
